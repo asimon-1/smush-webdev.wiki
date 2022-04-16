@@ -1,1 +1,3 @@
-Welcome to the smush-webdev wiki!
+This is a getting-started guide for using web pages as a part of mods for Super Smash Brothers Ultimate. The Nintendo switch includes two built-in web browser applets that are used for some menus in SSBU, including the how to play pages ("Offline Web Applet) and the eShop ("Online Web Applet"). By designing custom pages and opening them in the web applet, you can easily create full-featured and professionally-styled menus. For example, these menus may be used to configure your mod in-game.
+
+This tutorial assumes a familiarity with the use of Rust for SSBU Modding, as well as exposure to the three front-end web development languages - HTML, CSS, and Javascript.
